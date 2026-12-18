@@ -2398,7 +2398,8 @@
   "CBMijwFBVV95cUxPQlNhWEoxR29BdjJHRkZDbzNPVmNIemlodU1wdGxTRXR6NnAzLVpTbktHWmFSajZ6VmY4eWd5YVNQWWkwZzkwWnF4YmwyblRyLXVuOV9RU0tuV21tQ2pkMTZyZWpqRmtKYWJrempMMWdyRVlRUTcySlVOZDlWUExialNaaXRPbmdRYmZJR2FYWQ": "2026-12-18T00:00:00+00:00",
   "at://did:plc:fhixez76yufh767ylg5km7um/app.bsky.feed.post/3n4vqzcdcuk2q": "2026-12-18T00:39:00+00:00",
   "CBMihwFBVV95cUxQUzZ2cWc3X2pmX1RHbGloRHdJQTlRNmVMMWRqVnNMSE00RFpfY3ExWGhlOE5yRTMyZTJpSGc0SzZ3YWZUc3htamhUSktBMHBaaGxkM0oxM2VoSmxDUFZsQnptYmlNRmdldHd1NE9XUlMwUU9SSU5wRVdtVVVFTFlmVHlVak1BVFk": "2026-12-18T03:04:00+00:00",
-  "CBMingFBVV95cUxQWWEtaERsTlJQWHRFcURaUG5iYUdSbzNlcjByZ2UwMmVjZi1aMjZFQWR0ZmdISmI2d0JEVFV2LVRPa2VKZjdqalU0MFZnM3hxNm95aU5BRjlDWndxOWJyZFRJb3dQMTlpa0FqbEQ3NWxaNnp3TV81X0U1eGk1QklWX2QtakRyeTl1cVdFeDhHb2piTnk0WGlieW93U1FmZw": "2026-12-18T04:35:49+00:00"
+  "CBMingFBVV95cUxQWWEtaERsTlJQWHRFcURaUG5iYUdSbzNlcjByZ2UwMmVjZi1aMjZFQWR0ZmdISmI2d0JEVFV2LVRPa2VKZjdqalU0MFZnM3hxNm95aU5BRjlDWndxOWJyZFRJb3dQMTlpa0FqbEQ3NWxaNnp3TV81X0U1eGk1QklWX2QtakRyeTl1cVdFeDhHb2piTnk0WGlieW93U1FmZw": "2026-12-18T04:35:49+00:00",
+  "CBMigAFBVV95cUxNVG9yMi04UWxXVnp3cEZsTDBlMGVwM3FmcDVvclpRYVJac0ZNazNEMFRWZ0Nkam1vMXVqbmtzZW53ZGtodWF5Vzc0TVJDdUhkYWF1TV94R1pmR082ZHFjVEhHNXREcTBIX1ZwaVdLREhfSXBndmVaX2RlbGFEV1psVg": "2026-12-18T09:24:40+00:00"
  },
  "fontes": [
   "blizzard-tracker",
@@ -2411,11 +2412,6 @@
   "youtube"
  ],
  "recentes": [
-  {
-   "titulo": "Welcome, Liam O'Brien — the voice of Hudson in #Overwatch 🎙️",
-   "titulo_original": "Welcome, Liam O'Brien — the voice of Hudson in #Overwatch 🎙️",
-   "data": "2026-12-03T19:05:00+00:00"
-  },
   {
    "titulo": "New Drives Event in #Overwatch 🔻",
    "titulo_original": "New Drives Event in #Overwatch 🔻",
@@ -2710,6 +2706,11 @@
    "titulo": "Story Details Teased in #Overwatch 📚",
    "titulo_original": "Story Details Teased in #Overwatch 📚",
    "data": "2026-12-18T00:39:00+00:00"
+  },
+  {
+   "titulo": "Overwatch terá 3 Filas Competitivas ativas até 4 de janeiro",
+   "titulo_original": "Ranks do Overwatch: 3 Filas Competitivas até 4 de Janeiro - shattered.io",
+   "data": "2026-12-18T09:24:40+00:00"
   }
  ]
 }
